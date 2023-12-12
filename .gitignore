@@ -1,8 +1,23 @@
-numpy
-pandas
-scikit-learn
-matplotlib
-seaborn
-statsmodels
-scipy
-pygam
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folders
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+*.Zone.Identifier
